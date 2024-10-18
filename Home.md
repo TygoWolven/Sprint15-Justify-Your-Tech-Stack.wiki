@@ -1,1 +1,3 @@
-Welcome to the Sprint15-Justify-Your-Tech-Stack wiki!
+Welkom in de wiki van deeltaak: "Justify your Tech Stack".
+
+In deze wiki heb ik mijn onderzoek van het Framework Astro gedocumenteerd.
