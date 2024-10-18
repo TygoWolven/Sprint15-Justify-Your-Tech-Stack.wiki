@@ -5,6 +5,13 @@ De gebruikers hebben een aantal eisen die voor een goede gebruikerservaring moet
 - Snel en gemakkelijk het schoolrooster kunnen zien
 - Een duidelijk overzicht hebben van welke opdrachten er bij welke sprint horen
 
+Voordelen:
+- Hele goede laadtijden vanwege minimale Javascript, dit zorgt ervoor dat de websites goed te gebruiken zijn voor langzamere apparaten.
+- De toegankelijkheid is heel goed, omdat Astro vooral met HTML werkt.
+
+Nadelen:
+- Als je complexe interacties wilt maken zul je externe Javascript library's nodig hebben.
+
 ## Developer Experience
 Bij een Tech Stack is het belangrijk dat deze fijn is te gebruiken voor de developers.
 
