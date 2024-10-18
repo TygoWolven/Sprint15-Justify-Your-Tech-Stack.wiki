@@ -6,10 +6,10 @@ De gebruikers hebben een aantal eisen die voor een goede gebruikerservaring moet
 - Een duidelijk overzicht hebben van welke opdrachten er bij welke sprint horen
 
 ## Developer Experience
+Bij een Tech Stack is het belangrijk dat deze fijn is te gebruiken voor de developers.
 
 ## Content Management Experience
 
 ## Presentatie
-
 Link naar mijn slides: <br>
 https://www.canva.com/design/DAGT6aQ7gBU/TUHvst3wJDokPSb5i8YURQ/edit?utm_content=DAGT6aQ7gBU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
