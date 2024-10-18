@@ -1,4 +1,9 @@
 ## User Experience
+Voor het kiezen van de juiste Tech Stack kun je rekening houden met je eindgebruikers. In mijn geval zijn de eindgebruikers de docenten en leerlingen van de opleiding Frontend Design & Development. De website wordt zowel op Desktop als op Mobile vaak gebruikt.
+
+De gebruikers hebben een aantal eisen die voor een goede gebruikerservaring moeten zorgen:
+- Snel en gemakkelijk het schoolrooster kunnen zien
+- Een duidelijk overzicht hebben van welke opdrachten er bij welke sprint horen
 
 ## Developer Experience
 
